@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My Portfolio</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+    </head>
+    <body>
+        
+        <nav class="navbar bg-dark">
+            <div>
+                <a class="navbar-brand text-white ps-3" href="#">My Portfolio</a>
+                <a class="text-white" href="#portfolio">Portfolio</a>
+                <a class="text-white ms-3" href="#contact">Contact</a>
+            </div>
+        </nav>
+
+        <section id="portfolio" class="m-5 p-4" style="background-color: green;">
+            <h2 class="text-center mb-4">My Projects</h2>
+
+            <div class="row">
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="project1.jpg" class="card-img-top" alt="Project 1 Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Cardreamer Animatic</h5>
+                            <p class="card-text">A short animatic about a game proposal.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#project1Modal">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="project2.jpg" class="card-img-top" alt="Project 2 Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Fish Clicker Game</h5>
+                            <p class="card-text">A simple clicker game made with Unity.</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#project2Modal">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 mb-3">
+                    <div class="card">
+                        <img src="project3.jpg" class="card-img-top" alt="Project 3 Image">
+                        <div class="card-body">
+                            <h5 class="card-title">Ghostly Conundrums Game</h5>
+                            <p class="card-text">A short platformer game made with Construct 2</p>
+                            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#project3Modal">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="modal fade" id="project1Modal" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5>Project Details</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        I made this animatic as the major assessment 3 of our course Principles of 2D Animation.
+                        This animatic serves as a trailer for a game proposal I made up for the course. 
+                        The game is a roguelike deckbuilder inspired by the game Slay the Spire.
+                        This animatic shows the main character of the game and his adventures through dreams.
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="project2Modal" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5>Project Details</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        Fish Clicker is game I made with Unity as a graded task for our course Game Programming 2. 
+                        In Fish Clicker, players can purchase four types of fish at varying prices and interact with them by feeding and selling. 
+                        Feeding drops food that attracts fish, prompting them to seek out other fed fish to breed and spawn new fish of the same type. 
+                        Players can sell fish by clicking on them for 40% of their purchase price. 
+                        The game also features upgrades like an AutoFeeder, which automatically spawns food every second, 
+                        and an AutoSeller, which sells random fish at the same interval, adding automation to the gameplay.
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="modal fade" id="project3Modal" tabindex="-1">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5>Project Details</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                    </div>
+                    <div class="modal-body">
+                        Ghostly Conundrums is a game I made with Construct 2 as a graded task in our course Introduction to Game Design and Development.
+                        This game was made with the theme "Split in Two" in mind.
+                        In the game you play as character who is able to split into a ghost form and control various objects.
+                        This short game includes a Menu, three levels, and a win screen.
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <section id="contact" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-4">Contact Me</h2>
+                <form id="contactForm">
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Name</label>
+                        <input type="text" class="form-control" id="name" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email address</label>
+                        <input type="email" class="form-control" id="email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Submit</button>
+                </form>
+            </div>
+        </section>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="script.js"></script>
+
+    </body>
+</html>
+
